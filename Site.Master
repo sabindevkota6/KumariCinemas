@@ -1,0 +1,199 @@
+<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Site.master.cs" Inherits="Sabin_DAWD.SiteMaster" %>
+
+<!DOCTYPE html>
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head runat="server">
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link href="Content/bootstrap.min.css" rel="stylesheet" />
+    <!-- Shared Styles -->
+    <style>
+        .field-error {
+            display: block;
+            margin-top: 4px;
+            line-height: 1.2;
+        }
+        .sidebar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 260px;
+            height: 100%;
+            background-color: #ffffff;
+            border-right: 1px solid #e0d5c7;
+            padding-top: 20px;
+            transition: width 0.3s;
+            overflow-x: hidden;
+            z-index: 1000;
+        }
+        .sidebar.collapsed {
+            width: 0;
+            border-right: none;
+        }
+        .sidebar-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 10px 15px;
+            margin-bottom: 10px;
+        }
+        .toggle-btn {
+            position: fixed;
+            top: 29px;
+            left: 215px;
+            background: none;
+            border: none;
+            color: #A48374;
+            font-size: 22px;
+            cursor: pointer;
+            z-index: 2100;
+            transition: left 0.3s;
+        }
+        .sidebar-header .brand-text {
+            font-size: 22px;
+            font-weight: bold;
+            color: #A48374;
+            white-space: nowrap;
+        }
+        .sidebar-divider {
+            border-top: 2px solid #A48374;
+            margin: 0 15px 15px 15px;
+        }
+        .sidebar.collapsed .brand-text {
+            display: none;
+        }
+        /* To make the button slide to left corner when sidebar is hidden */
+        .sidebar.collapsed .toggle-btn {
+            left: 15px;
+        }
+        .sidebar-title {
+            padding: 10px 20px;
+            font-size: 16px;
+            text-transform: uppercase;
+            color: #A48374;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+        .sidebar.collapsed .sidebar-title {
+            display: none;
+        }
+        .sidebar a {
+            display: block;
+            padding: 10px 20px;
+            color: #5a5a5a;
+            text-decoration: none;
+            font-size: 15px;
+            border-radius: 8px;
+            margin: 2px 10px;
+            transition: background 0.2s, color 0.2s;
+        }
+        .sidebar a:hover {
+            background-color: #f5efe7;
+            color: #A48374;
+        }
+        .sidebar a.active {
+            background-color: #A48374;
+            color: #ffffff;
+            font-weight: bold;
+        }
+        .sidebar.collapsed a span {
+            display: none;
+        }
+        .main-content {
+            margin-left: 260px;
+            padding: 40px 60px;
+            transition: margin-left 0.3s;
+        }
+        .main-content.expanded {
+            margin-left: 0;
+        }
+
+        /* Mobile Responsive Adjustments */
+        @media (max-width: 991px) {
+            .sidebar {
+                width: 0;
+                z-index: 2000;
+            }
+            /* Displaying sidebar as an overlay on mobile screen */
+            .sidebar.collapsed {
+                width: 260px;
+            }
+            /* Position button at the corner on mobile by default */
+            .toggle-btn {
+                left: 15px !important;
+            }
+            /* Slide button with sidebar when it opens on mobile */
+            .sidebar.collapsed .toggle-btn {
+                left: 215px !important;
+            }
+            /* ensuring text shows up when opened on mobile */
+            .sidebar.collapsed .brand-text, 
+            .sidebar.collapsed .sidebar-title,
+            .sidebar.collapsed a span {
+                display: block !important;
+            }
+            /* Removing margin for content on small screens */
+            .main-content {
+                margin-left: 0 !important;
+                padding: 60px 15px 20px 15px !important;
+            }
+            /* Forcing tables, forms and charts to scroll horizontally if they are too wide */
+            .table-container, .form-container, .chart-container {
+                overflow-x: auto !important;
+                padding: 15px !important;
+            }
+        }
+    </style>
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body>
+    <form id="form1" runat="server">
+
+        <!-- Sidebar -->
+        <div class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <span class="brand-text">KUMARI CINEMAS</span>
+                <button type="button" class="toggle-btn" onclick="toggleSidebar()">&#9776;</button>
+            </div>
+            <hr class="sidebar-divider" />
+            <a href="Dashboard.aspx" id="linkDashboard" runat="server"><span>Dashboard</span></a>
+       <div class="sidebar-title">Basic Forms</div>
+   <a href="UserDetails.aspx" id="linkUser" runat="server"><span>User Details</span></a>
+            <a href="MovieDetails.aspx" id="linkMovie" runat="server"><span>Movie Details</span></a>
+     <a href="ShowDetails.aspx" id="linkShow" runat="server"><span>Show Details</span></a>
+            <a href="TicketDetails.aspx" id="linkTicket" runat="server"><span>Ticket Details</span></a>
+            <a href="TheaterCityHallDetails.aspx" id="linkTheaterCityHall" runat="server"><span>Theater City Hall Details</span></a>
+   <div class="sidebar-title" style="margin-top: 15px;">Complex Web Forms</div>
+            <a href="MovieOccupancy.aspx" id="linkMovieOccupancy" runat="server"><span>Movie Occupancy</span></a>
+            <a href="TheaterMovieSchedule.aspx" id="linkTheaterMovieSchedule" runat="server"><span>Theater Movie Schedule</span></a>
+            <a href="UserTicketHistory.aspx" id="linkUserTicketHistory" runat="server"><span>User Ticket History</span></a>
+   </div>
+
+        <!-- Main Content -->
+        <div class="main-content" id="mainContent">
+            <asp:ContentPlaceHolder ID="MainContent" runat="server">
+            </asp:ContentPlaceHolder>
+        </div>
+
+    </form>
+
+    <script src="Scripts/bootstrap.bundle.min.js"></script>
+    <script>
+        function toggleSidebar() {
+            var sidebar = document.getElementById('sidebar');
+            var mainContent = document.getElementById('mainContent');
+            sidebar.classList.toggle('collapsed');
+            mainContent.classList.toggle('expanded');
+        }
+
+        // Global handler to hide error banners on any click
+        document.onclick = function (e) {
+            var banners = document.getElementsByClassName('error-banner');
+            for (var i = 0; i < banners.length; i++) {
+                banners[i].style.display = 'none';
+            }
+        };
+    </script>
+</body>
+</html>

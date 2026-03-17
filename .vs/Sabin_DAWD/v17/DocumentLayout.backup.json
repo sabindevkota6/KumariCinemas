@@ -1,0 +1,529 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\N I T R O 5\\Desktop\\Sabin_DAWD\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{199002DF-E7E8-4341-A8F3-EDFCC79CEE22}|Sabin_DAWD.csproj|c:\\users\\n i t r o 5\\desktop\\sabin_dawd\\ticketdetails.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{199002DF-E7E8-4341-A8F3-EDFCC79CEE22}|Sabin_DAWD.csproj|solutionrelative:ticketdetails.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{199002DF-E7E8-4341-A8F3-EDFCC79CEE22}|Sabin_DAWD.csproj|C:\\Users\\N I T R O 5\\Desktop\\Sabin_DAWD\\showdetails.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{199002DF-E7E8-4341-A8F3-EDFCC79CEE22}|Sabin_DAWD.csproj|solutionrelative:showdetails.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{199002DF-E7E8-4341-A8F3-EDFCC79CEE22}|Sabin_DAWD.csproj|c:\\users\\n i t r o 5\\desktop\\sabin_dawd\\moviedetails.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{199002DF-E7E8-4341-A8F3-EDFCC79CEE22}|Sabin_DAWD.csproj|solutionrelative:moviedetails.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{199002DF-E7E8-4341-A8F3-EDFCC79CEE22}|Sabin_DAWD.csproj|C:\\Users\\N I T R O 5\\Desktop\\Sabin_DAWD\\theatercityhalldetails.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{199002DF-E7E8-4341-A8F3-EDFCC79CEE22}|Sabin_DAWD.csproj|solutionrelative:theatercityhalldetails.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{199002DF-E7E8-4341-A8F3-EDFCC79CEE22}|Sabin_DAWD.csproj|C:\\Users\\N I T R O 5\\Desktop\\Sabin_DAWD\\userdetails.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{199002DF-E7E8-4341-A8F3-EDFCC79CEE22}|Sabin_DAWD.csproj|solutionrelative:userdetails.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{199002DF-E7E8-4341-A8F3-EDFCC79CEE22}|Sabin_DAWD.csproj|C:\\Users\\N I T R O 5\\Desktop\\Sabin_DAWD\\ticketdetails.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{199002DF-E7E8-4341-A8F3-EDFCC79CEE22}|Sabin_DAWD.csproj|solutionrelative:ticketdetails.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{199002DF-E7E8-4341-A8F3-EDFCC79CEE22}|Sabin_DAWD.csproj|C:\\Users\\N I T R O 5\\Desktop\\Sabin_DAWD\\showdetails.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{199002DF-E7E8-4341-A8F3-EDFCC79CEE22}|Sabin_DAWD.csproj|solutionrelative:showdetails.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{199002DF-E7E8-4341-A8F3-EDFCC79CEE22}|Sabin_DAWD.csproj|C:\\Users\\N I T R O 5\\Desktop\\Sabin_DAWD\\theatercityhalldetails.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{199002DF-E7E8-4341-A8F3-EDFCC79CEE22}|Sabin_DAWD.csproj|solutionrelative:theatercityhalldetails.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{199002DF-E7E8-4341-A8F3-EDFCC79CEE22}|Sabin_DAWD.csproj|C:\\Users\\N I T R O 5\\Desktop\\Sabin_DAWD\\moviedetails.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{199002DF-E7E8-4341-A8F3-EDFCC79CEE22}|Sabin_DAWD.csproj|solutionrelative:moviedetails.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{199002DF-E7E8-4341-A8F3-EDFCC79CEE22}|Sabin_DAWD.csproj|C:\\Users\\N I T R O 5\\Desktop\\Sabin_DAWD\\userdetails.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{199002DF-E7E8-4341-A8F3-EDFCC79CEE22}|Sabin_DAWD.csproj|solutionrelative:userdetails.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{199002DF-E7E8-4341-A8F3-EDFCC79CEE22}|Sabin_DAWD.csproj|C:\\Users\\N I T R O 5\\Desktop\\Sabin_DAWD\\site.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}",
+      "RelativeMoniker": "D:0:0:{199002DF-E7E8-4341-A8F3-EDFCC79CEE22}|Sabin_DAWD.csproj|solutionrelative:site.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{199002DF-E7E8-4341-A8F3-EDFCC79CEE22}|Sabin_DAWD.csproj|C:\\Users\\N I T R O 5\\Desktop\\Sabin_DAWD\\usertickethistory.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{199002DF-E7E8-4341-A8F3-EDFCC79CEE22}|Sabin_DAWD.csproj|solutionrelative:usertickethistory.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{199002DF-E7E8-4341-A8F3-EDFCC79CEE22}|Sabin_DAWD.csproj|C:\\Users\\N I T R O 5\\Desktop\\Sabin_DAWD\\theatermovieschedule.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{199002DF-E7E8-4341-A8F3-EDFCC79CEE22}|Sabin_DAWD.csproj|solutionrelative:theatermovieschedule.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{199002DF-E7E8-4341-A8F3-EDFCC79CEE22}|Sabin_DAWD.csproj|C:\\Users\\N I T R O 5\\Desktop\\Sabin_DAWD\\movieoccupancy.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{199002DF-E7E8-4341-A8F3-EDFCC79CEE22}|Sabin_DAWD.csproj|solutionrelative:movieoccupancy.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{199002DF-E7E8-4341-A8F3-EDFCC79CEE22}|Sabin_DAWD.csproj|C:\\Users\\N I T R O 5\\Desktop\\Sabin_DAWD\\dashboard.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{199002DF-E7E8-4341-A8F3-EDFCC79CEE22}|Sabin_DAWD.csproj|solutionrelative:dashboard.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{199002DF-E7E8-4341-A8F3-EDFCC79CEE22}|Sabin_DAWD.csproj|C:\\Users\\N I T R O 5\\Desktop\\Sabin_DAWD\\ticketdetails.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{199002DF-E7E8-4341-A8F3-EDFCC79CEE22}|Sabin_DAWD.csproj|solutionrelative:ticketdetails.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{199002DF-E7E8-4341-A8F3-EDFCC79CEE22}|Sabin_DAWD.csproj|C:\\Users\\N I T R O 5\\Desktop\\Sabin_DAWD\\dashboard.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{199002DF-E7E8-4341-A8F3-EDFCC79CEE22}|Sabin_DAWD.csproj|solutionrelative:dashboard.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{199002DF-E7E8-4341-A8F3-EDFCC79CEE22}|Sabin_DAWD.csproj|C:\\Users\\N I T R O 5\\Desktop\\Sabin_DAWD\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{199002DF-E7E8-4341-A8F3-EDFCC79CEE22}|Sabin_DAWD.csproj|solutionrelative:web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{199002DF-E7E8-4341-A8F3-EDFCC79CEE22}|Sabin_DAWD.csproj|C:\\Users\\N I T R O 5\\Desktop\\Sabin_DAWD\\movieoccupancy.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{199002DF-E7E8-4341-A8F3-EDFCC79CEE22}|Sabin_DAWD.csproj|solutionrelative:movieoccupancy.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{199002DF-E7E8-4341-A8F3-EDFCC79CEE22}|Sabin_DAWD.csproj|C:\\Users\\N I T R O 5\\Desktop\\Sabin_DAWD\\site.master.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{199002DF-E7E8-4341-A8F3-EDFCC79CEE22}|Sabin_DAWD.csproj|solutionrelative:site.master.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{199002DF-E7E8-4341-A8F3-EDFCC79CEE22}|Sabin_DAWD.csproj|C:\\Users\\N I T R O 5\\Desktop\\Sabin_DAWD\\site.master.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{199002DF-E7E8-4341-A8F3-EDFCC79CEE22}|Sabin_DAWD.csproj|solutionrelative:site.master.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{199002DF-E7E8-4341-A8F3-EDFCC79CEE22}|Sabin_DAWD.csproj|C:\\Users\\N I T R O 5\\Desktop\\Sabin_DAWD\\halldetails.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{199002DF-E7E8-4341-A8F3-EDFCC79CEE22}|Sabin_DAWD.csproj|solutionrelative:halldetails.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{199002DF-E7E8-4341-A8F3-EDFCC79CEE22}|Sabin_DAWD.csproj|C:\\Users\\N I T R O 5\\Desktop\\Sabin_DAWD\\theaterdetails.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{199002DF-E7E8-4341-A8F3-EDFCC79CEE22}|Sabin_DAWD.csproj|solutionrelative:theaterdetails.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{199002DF-E7E8-4341-A8F3-EDFCC79CEE22}|Sabin_DAWD.csproj|C:\\Users\\N I T R O 5\\Desktop\\Sabin_DAWD\\theatercityhalldetails.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{199002DF-E7E8-4341-A8F3-EDFCC79CEE22}|Sabin_DAWD.csproj|solutionrelative:theatercityhalldetails.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{199002DF-E7E8-4341-A8F3-EDFCC79CEE22}|Sabin_DAWD.csproj|C:\\Users\\N I T R O 5\\Desktop\\Sabin_DAWD\\usertickethistory.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{199002DF-E7E8-4341-A8F3-EDFCC79CEE22}|Sabin_DAWD.csproj|solutionrelative:usertickethistory.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{199002DF-E7E8-4341-A8F3-EDFCC79CEE22}|Sabin_DAWD.csproj|C:\\Users\\N I T R O 5\\Desktop\\Sabin_DAWD\\dashboard.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{199002DF-E7E8-4341-A8F3-EDFCC79CEE22}|Sabin_DAWD.csproj|solutionrelative:dashboard.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{199002DF-E7E8-4341-A8F3-EDFCC79CEE22}|Sabin_DAWD.csproj|C:\\Users\\N I T R O 5\\Desktop\\Sabin_DAWD\\content\\bootstrap.min.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{199002DF-E7E8-4341-A8F3-EDFCC79CEE22}|Sabin_DAWD.csproj|solutionrelative:content\\bootstrap.min.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{199002DF-E7E8-4341-A8F3-EDFCC79CEE22}|Sabin_DAWD.csproj|C:\\Users\\N I T R O 5\\Desktop\\Sabin_DAWD\\showdetails.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{199002DF-E7E8-4341-A8F3-EDFCC79CEE22}|Sabin_DAWD.csproj|solutionrelative:showdetails.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{199002DF-E7E8-4341-A8F3-EDFCC79CEE22}|Sabin_DAWD.csproj|C:\\Users\\N I T R O 5\\Desktop\\Sabin_DAWD\\userdetails.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{199002DF-E7E8-4341-A8F3-EDFCC79CEE22}|Sabin_DAWD.csproj|solutionrelative:userdetails.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{199002DF-E7E8-4341-A8F3-EDFCC79CEE22}|Sabin_DAWD.csproj|C:\\Users\\N I T R O 5\\Desktop\\Sabin_DAWD\\moviedetails.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{199002DF-E7E8-4341-A8F3-EDFCC79CEE22}|Sabin_DAWD.csproj|solutionrelative:moviedetails.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UserDetails.aspx",
+              "DocumentMoniker": "C:\\Users\\N I T R O 5\\Desktop\\Sabin_DAWD\\UserDetails.aspx",
+              "RelativeDocumentMoniker": "UserDetails.aspx",
+              "ToolTip": "C:\\Users\\N I T R O 5\\Desktop\\Sabin_DAWD\\UserDetails.aspx",
+              "RelativeToolTip": "UserDetails.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-03-05T12:43:11.298Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MovieDetails.aspx",
+              "DocumentMoniker": "C:\\Users\\N I T R O 5\\Desktop\\Sabin_DAWD\\MovieDetails.aspx",
+              "RelativeDocumentMoniker": "MovieDetails.aspx",
+              "ToolTip": "C:\\Users\\N I T R O 5\\Desktop\\Sabin_DAWD\\MovieDetails.aspx",
+              "RelativeToolTip": "MovieDetails.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-03-17T04:38:39.552Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TheaterCityHallDetails.aspx",
+              "DocumentMoniker": "C:\\Users\\N I T R O 5\\Desktop\\Sabin_DAWD\\TheaterCityHallDetails.aspx",
+              "RelativeDocumentMoniker": "TheaterCityHallDetails.aspx",
+              "ToolTip": "C:\\Users\\N I T R O 5\\Desktop\\Sabin_DAWD\\TheaterCityHallDetails.aspx",
+              "RelativeToolTip": "TheaterCityHallDetails.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-03-17T04:37:08.303Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TicketDetails.aspx",
+              "DocumentMoniker": "C:\\Users\\N I T R O 5\\Desktop\\Sabin_DAWD\\TicketDetails.aspx",
+              "RelativeDocumentMoniker": "TicketDetails.aspx",
+              "ToolTip": "C:\\Users\\N I T R O 5\\Desktop\\Sabin_DAWD\\TicketDetails.aspx",
+              "RelativeToolTip": "TicketDetails.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-03-17T08:28:24.111Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ShowDetails.aspx",
+              "DocumentMoniker": "C:\\Users\\N I T R O 5\\Desktop\\Sabin_DAWD\\ShowDetails.aspx",
+              "RelativeDocumentMoniker": "ShowDetails.aspx",
+              "ToolTip": "C:\\Users\\N I T R O 5\\Desktop\\Sabin_DAWD\\ShowDetails.aspx",
+              "RelativeToolTip": "ShowDetails.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-03-05T12:26:07.384Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ShowDetails.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\N I T R O 5\\Desktop\\Sabin_DAWD\\ShowDetails.aspx.cs",
+              "RelativeDocumentMoniker": "ShowDetails.aspx.cs",
+              "ToolTip": "C:\\Users\\N I T R O 5\\Desktop\\Sabin_DAWD\\ShowDetails.aspx.cs",
+              "RelativeToolTip": "ShowDetails.aspx.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAgwFAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T04:25:11.397Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TicketDetails.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\N I T R O 5\\Desktop\\Sabin_DAWD\\TicketDetails.aspx.cs",
+              "RelativeDocumentMoniker": "TicketDetails.aspx.cs",
+              "ToolTip": "C:\\Users\\N I T R O 5\\Desktop\\Sabin_DAWD\\TicketDetails.aspx.cs",
+              "RelativeToolTip": "TicketDetails.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T11:16:48.595Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "TheaterCityHallDetails.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\N I T R O 5\\Desktop\\Sabin_DAWD\\TheaterCityHallDetails.aspx.cs",
+              "RelativeDocumentMoniker": "TheaterCityHallDetails.aspx.cs",
+              "ToolTip": "C:\\Users\\N I T R O 5\\Desktop\\Sabin_DAWD\\TheaterCityHallDetails.aspx.cs",
+              "RelativeToolTip": "TheaterCityHallDetails.aspx.cs",
+              "ViewState": "AgIAAHoAAAAAAAAAAAAhwBYAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T04:25:01.63Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MovieDetails.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\N I T R O 5\\Desktop\\Sabin_DAWD\\MovieDetails.aspx.cs",
+              "RelativeDocumentMoniker": "MovieDetails.aspx.cs",
+              "ToolTip": "C:\\Users\\N I T R O 5\\Desktop\\Sabin_DAWD\\MovieDetails.aspx.cs",
+              "RelativeToolTip": "MovieDetails.aspx.cs",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAAAFUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T04:38:39.734Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "UserDetails.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\N I T R O 5\\Desktop\\Sabin_DAWD\\UserDetails.aspx.cs",
+              "RelativeDocumentMoniker": "UserDetails.aspx.cs",
+              "ToolTip": "C:\\Users\\N I T R O 5\\Desktop\\Sabin_DAWD\\UserDetails.aspx.cs",
+              "RelativeToolTip": "UserDetails.aspx.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAAAFAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T04:38:39.49Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Site.Master",
+              "DocumentMoniker": "C:\\Users\\N I T R O 5\\Desktop\\Sabin_DAWD\\Site.Master",
+              "RelativeDocumentMoniker": "Site.Master",
+              "ToolTip": "C:\\Users\\N I T R O 5\\Desktop\\Sabin_DAWD\\Site.Master",
+              "RelativeToolTip": "Site.Master",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-03-06T17:43:38.653Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "UserTicketHistory.aspx",
+              "DocumentMoniker": "C:\\Users\\N I T R O 5\\Desktop\\Sabin_DAWD\\UserTicketHistory.aspx",
+              "RelativeDocumentMoniker": "UserTicketHistory.aspx",
+              "ToolTip": "C:\\Users\\N I T R O 5\\Desktop\\Sabin_DAWD\\UserTicketHistory.aspx",
+              "RelativeToolTip": "UserTicketHistory.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-03-08T14:55:50.228Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "TheaterMovieSchedule.aspx",
+              "DocumentMoniker": "C:\\Users\\N I T R O 5\\Desktop\\Sabin_DAWD\\TheaterMovieSchedule.aspx",
+              "RelativeDocumentMoniker": "TheaterMovieSchedule.aspx",
+              "ToolTip": "C:\\Users\\N I T R O 5\\Desktop\\Sabin_DAWD\\TheaterMovieSchedule.aspx",
+              "RelativeToolTip": "TheaterMovieSchedule.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-03-08T15:57:28.133Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "MovieOccupancy.aspx",
+              "DocumentMoniker": "C:\\Users\\N I T R O 5\\Desktop\\Sabin_DAWD\\MovieOccupancy.aspx",
+              "RelativeDocumentMoniker": "MovieOccupancy.aspx",
+              "ToolTip": "C:\\Users\\N I T R O 5\\Desktop\\Sabin_DAWD\\MovieOccupancy.aspx",
+              "RelativeToolTip": "MovieOccupancy.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-03-08T17:56:21.258Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "ShowDetails.aspx.designer.cs",
+              "DocumentMoniker": "C:\\Users\\N I T R O 5\\Desktop\\Sabin_DAWD\\ShowDetails.aspx.designer.cs",
+              "RelativeDocumentMoniker": "ShowDetails.aspx.designer.cs",
+              "ToolTip": "C:\\Users\\N I T R O 5\\Desktop\\Sabin_DAWD\\ShowDetails.aspx.designer.cs",
+              "RelativeToolTip": "ShowDetails.aspx.designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAxwCwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T04:38:39.805Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "UserDetails.aspx.designer.cs",
+              "DocumentMoniker": "C:\\Users\\N I T R O 5\\Desktop\\Sabin_DAWD\\UserDetails.aspx.designer.cs",
+              "RelativeDocumentMoniker": "UserDetails.aspx.designer.cs",
+              "ToolTip": "C:\\Users\\N I T R O 5\\Desktop\\Sabin_DAWD\\UserDetails.aspx.designer.cs",
+              "RelativeToolTip": "UserDetails.aspx.designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAxwCwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T04:38:39.916Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "MovieDetails.aspx.designer.cs",
+              "DocumentMoniker": "C:\\Users\\N I T R O 5\\Desktop\\Sabin_DAWD\\MovieDetails.aspx.designer.cs",
+              "RelativeDocumentMoniker": "MovieDetails.aspx.designer.cs",
+              "ToolTip": "C:\\Users\\N I T R O 5\\Desktop\\Sabin_DAWD\\MovieDetails.aspx.designer.cs",
+              "RelativeToolTip": "MovieDetails.aspx.designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAxwCMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T04:38:40.073Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "TicketDetails.aspx.designer.cs",
+              "DocumentMoniker": "C:\\Users\\N I T R O 5\\Desktop\\Sabin_DAWD\\TicketDetails.aspx.designer.cs",
+              "RelativeDocumentMoniker": "TicketDetails.aspx.designer.cs",
+              "ToolTip": "C:\\Users\\N I T R O 5\\Desktop\\Sabin_DAWD\\TicketDetails.aspx.designer.cs",
+              "RelativeToolTip": "TicketDetails.aspx.designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T11:17:26.502Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Dashboard.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\N I T R O 5\\Desktop\\Sabin_DAWD\\Dashboard.aspx.cs",
+              "RelativeDocumentMoniker": "Dashboard.aspx.cs",
+              "ToolTip": "C:\\Users\\N I T R O 5\\Desktop\\Sabin_DAWD\\Dashboard.aspx.cs",
+              "RelativeToolTip": "Dashboard.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T19:55:25.608Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Dashboard.aspx",
+              "DocumentMoniker": "C:\\Users\\N I T R O 5\\Desktop\\Sabin_DAWD\\Dashboard.aspx",
+              "RelativeDocumentMoniker": "Dashboard.aspx",
+              "ToolTip": "C:\\Users\\N I T R O 5\\Desktop\\Sabin_DAWD\\Dashboard.aspx",
+              "RelativeToolTip": "Dashboard.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-03-08T19:55:07.26Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "bootstrap.min.css",
+              "DocumentMoniker": "C:\\Users\\N I T R O 5\\Desktop\\Sabin_DAWD\\Content\\bootstrap.min.css",
+              "RelativeDocumentMoniker": "Content\\bootstrap.min.css",
+              "ToolTip": "C:\\Users\\N I T R O 5\\Desktop\\Sabin_DAWD\\Content\\bootstrap.min.css",
+              "RelativeToolTip": "Content\\bootstrap.min.css",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-03-09T08:39:31.278Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Dashboard.aspx.designer.cs",
+              "DocumentMoniker": "C:\\Users\\N I T R O 5\\Desktop\\Sabin_DAWD\\Dashboard.aspx.designer.cs",
+              "RelativeDocumentMoniker": "Dashboard.aspx.designer.cs",
+              "ToolTip": "C:\\Users\\N I T R O 5\\Desktop\\Sabin_DAWD\\Dashboard.aspx.designer.cs",
+              "RelativeToolTip": "Dashboard.aspx.designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAEBVwI8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T20:08:19.067Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\Users\\N I T R O 5\\Desktop\\Sabin_DAWD\\Web.config",
+              "RelativeDocumentMoniker": "Web.config",
+              "ToolTip": "C:\\Users\\N I T R O 5\\Desktop\\Sabin_DAWD\\Web.config",
+              "RelativeToolTip": "Web.config",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-03-08T20:08:36.794Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "UserTicketHistory.aspx.designer.cs",
+              "DocumentMoniker": "C:\\Users\\N I T R O 5\\Desktop\\Sabin_DAWD\\UserTicketHistory.aspx.designer.cs",
+              "RelativeDocumentMoniker": "UserTicketHistory.aspx.designer.cs",
+              "ToolTip": "C:\\Users\\N I T R O 5\\Desktop\\Sabin_DAWD\\UserTicketHistory.aspx.designer.cs",
+              "RelativeToolTip": "UserTicketHistory.aspx.designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAEBVwDUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T18:36:02.658Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "MovieOccupancy.aspx.designer.cs",
+              "DocumentMoniker": "C:\\Users\\N I T R O 5\\Desktop\\Sabin_DAWD\\MovieOccupancy.aspx.designer.cs",
+              "RelativeDocumentMoniker": "MovieOccupancy.aspx.designer.cs",
+              "ToolTip": "C:\\Users\\N I T R O 5\\Desktop\\Sabin_DAWD\\MovieOccupancy.aspx.designer.cs",
+              "RelativeToolTip": "MovieOccupancy.aspx.designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T18:33:30.315Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Site.Master.cs",
+              "DocumentMoniker": "C:\\Users\\N I T R O 5\\Desktop\\Sabin_DAWD\\Site.Master.cs",
+              "RelativeDocumentMoniker": "Site.Master.cs",
+              "ToolTip": "C:\\Users\\N I T R O 5\\Desktop\\Sabin_DAWD\\Site.Master.cs",
+              "RelativeToolTip": "Site.Master.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAowBcAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T17:44:28.892Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Site.Master.designer.cs",
+              "DocumentMoniker": "C:\\Users\\N I T R O 5\\Desktop\\Sabin_DAWD\\Site.Master.designer.cs",
+              "RelativeDocumentMoniker": "Site.Master.designer.cs",
+              "ToolTip": "C:\\Users\\N I T R O 5\\Desktop\\Sabin_DAWD\\Site.Master.designer.cs",
+              "RelativeToolTip": "Site.Master.designer.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAcwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T17:48:44.496Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "TheaterDetails.aspx",
+              "DocumentMoniker": "C:\\Users\\N I T R O 5\\Desktop\\Sabin_DAWD\\TheaterDetails.aspx",
+              "RelativeDocumentMoniker": "TheaterDetails.aspx",
+              "ToolTip": "C:\\Users\\N I T R O 5\\Desktop\\Sabin_DAWD\\TheaterDetails.aspx",
+              "RelativeToolTip": "TheaterDetails.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-03-05T11:27:40.94Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "HallDetails.aspx",
+              "DocumentMoniker": "C:\\Users\\N I T R O 5\\Desktop\\Sabin_DAWD\\HallDetails.aspx",
+              "RelativeDocumentMoniker": "HallDetails.aspx",
+              "ToolTip": "C:\\Users\\N I T R O 5\\Desktop\\Sabin_DAWD\\HallDetails.aspx",
+              "RelativeToolTip": "HallDetails.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-03-05T11:36:44.267Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "TheaterCityHallDetails.aspx.designer.cs",
+              "DocumentMoniker": "C:\\Users\\N I T R O 5\\Desktop\\Sabin_DAWD\\TheaterCityHallDetails.aspx.designer.cs",
+              "RelativeDocumentMoniker": "TheaterCityHallDetails.aspx.designer.cs",
+              "ToolTip": "C:\\Users\\N I T R O 5\\Desktop\\Sabin_DAWD\\TheaterCityHallDetails.aspx.designer.cs",
+              "RelativeToolTip": "TheaterCityHallDetails.aspx.designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAxwDkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T05:11:39.313Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
