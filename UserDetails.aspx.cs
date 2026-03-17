@@ -38,6 +38,7 @@ namespace Sabin_DAWD
             }
         }
 
+        // Error handling for deleting a record with existing relational dependency
         protected void GridView1_RowDeleted(object sender, GridViewDeletedEventArgs e)
         {
             if (e.Exception != null)
@@ -60,6 +61,7 @@ namespace Sabin_DAWD
             }
         }
 
+        // Confirmation popup for delete action
         protected void GridView1_RowDataBound(object sender, GridViewRowEventArgs e)
         {
             if (e.Row.RowType == DataControlRowType.DataRow)

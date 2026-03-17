@@ -19,7 +19,7 @@ namespace Sabin_DAWD
         {
             if (e.Exception != null)
             {
-                // Uniquness Constraint Violation
+                // Error handling for deleting a record that has an existing relational dependancy
                 if (e.Exception.Message.Contains("ORA-00001"))
                 {
                     lblErrorMessage.Text = "<strong>Insertion Failed:</strong> A ticket with this ID already exists. Please use a unique Ticket ID.";
@@ -31,7 +31,7 @@ namespace Sabin_DAWD
 
                 pnlError.Visible = true;
                 e.ExceptionHandled = true;
-                e.KeepInInsertMode = true; 
+                e.KeepInInsertMode = true;
             }
             else
             {
@@ -45,7 +45,6 @@ namespace Sabin_DAWD
         {
             if (e.Exception != null)
             {
-                // Specifically handle Oracle constraint violations (ORA-02292)
                 if (e.Exception.Message.Contains("ORA-02292"))
                 {
                     lblErrorMessage.Text = "<strong>Deletion Failed:</strong> This ticket record cannot be deleted because it is currently linked to an existing show record.";
@@ -77,7 +76,7 @@ namespace Sabin_DAWD
                         if (ctrl is LinkButton lb && lb.CommandName == "Delete")
                         {
                             lb.OnClientClick = "return confirm('Are you sure you want to delete this ticket?');";
-                            return; 
+                            return;
                         }
                     }
                 }

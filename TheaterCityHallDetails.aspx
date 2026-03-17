@@ -1,14 +1,14 @@
 <%@ Page Title="Theater City Hall Details - KumariCinemas" Language="C#" MasterPageFile="~/Site.Master" AutoEventWireup="true" CodeBehind="TheaterCityHallDetails.aspx.cs" Inherits="Sabin_DAWD.TheaterCityHallDetails" %>
 
 <asp:Content ID="HeadContent" ContentPlaceHolderID="head" runat="server">
-<!-- Page Styles -->
-<style>
-    body {
-        margin: 0;
-        font-family: Arial, sans-serif;
-        background-color: #FFFBEB;
-        color: #333333;
-    }
+    <!-- Page Styles -->
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #FFFBEB;
+            color: #333333;
+        }
     .page-title {
         font-size: 22px;
         font-weight: bold;
@@ -55,7 +55,6 @@
         border: 1px solid #e0d5c7;
         font-size: 13px;
         overflow-x: auto;
-        /* Removed custom height and flex rules that distorted the layout */
     }
     .table th, .table td {
         white-space: nowrap;
@@ -107,26 +106,26 @@
         background-color: #777777;
         color: #ffffff;
     }
-    .error-banner {
-        background-color: #d9534f;
-        color: #ffffff;
-        padding: 12px;
-        border-radius: 5px;
-        margin-top: 15px;
-        font-size: 13px;
-        font-weight: normal;
-    }
-</style>
+        .error-banner {
+            background-color: #d9534f;
+            color: #ffffff;
+            padding: 12px;
+            border-radius: 5px;
+            margin-top: 15px;
+            font-size: 13px;
+            font-weight: normal;
+        }
+    </style>
 </asp:Content>
 
 <asp:Content ID="BodyContent" ContentPlaceHolderID="MainContent" runat="server">
-<!-- Main Content -->
-<h2 class="page-title">Theater City Hall Details</h2>
-<p class="page-subtitle">You can view, edit and add theater and hall details from this page.</p>
-<hr style="border-top: 2px solid #A48374;" />
+    <!-- Main Content -->
+    <h2 class="page-title">Theater City Hall Details</h2>
+    <p class="page-subtitle">You can view, edit and add theater and hall details from this page.</p>
+    <hr style="border-top: 2px solid #A48374;" />
 
-<!-- Details Sections -->
-<div class="row">
+    <!-- Details Sections -->
+    <div class="row">
     <div class="col-md-6">
         <div class="table-container">
             <h3 class="section-title">Theater Details</h3>
@@ -189,43 +188,43 @@
             </asp:Panel>
         </div>
     </div>
-</div>
+    </div>
 
-<asp:SqlDataSource ID="SqlDataSource1" runat="server" ConnectionString="<%$ ConnectionStrings:ConnectionString %>" DeleteCommand="DELETE FROM &quot;THEATER&quot; WHERE &quot;THEATERID&quot; = :THEATERID" InsertCommand="INSERT INTO &quot;THEATER&quot; (&quot;THEATERID&quot;, &quot;THEATERNAME&quot;, &quot;THEATERCITY&quot;) VALUES (:THEATERID, :THEATERNAME, :THEATERCITY)" ProviderName="<%$ ConnectionStrings:ConnectionString.ProviderName %>" SelectCommand="SELECT * FROM &quot;THEATER&quot; ORDER BY &quot;THEATERID&quot;" UpdateCommand="UPDATE &quot;THEATER&quot; SET &quot;THEATERNAME&quot; = :THEATERNAME, &quot;THEATERCITY&quot; = :THEATERCITY WHERE &quot;THEATERID&quot; = :THEATERID">
-    <DeleteParameters>
-        <asp:Parameter Name="THEATERID" Type="Decimal" />
-    </DeleteParameters>
-    <InsertParameters>
-        <asp:Parameter Name="THEATERID" Type="Decimal" />
-        <asp:Parameter Name="THEATERNAME" Type="String" />
-        <asp:Parameter Name="THEATERCITY" Type="String" />
-    </InsertParameters>
-    <UpdateParameters>
-        <asp:Parameter Name="THEATERNAME" Type="String" />
-        <asp:Parameter Name="THEATERCITY" Type="String" />
-        <asp:Parameter Name="THEATERID" Type="Decimal" />
-    </UpdateParameters>
-</asp:SqlDataSource>
+    <asp:SqlDataSource ID="SqlDataSource1" runat="server" ConnectionString="<%$ ConnectionStrings:ConnectionString %>" DeleteCommand="DELETE FROM &quot;THEATER&quot; WHERE &quot;THEATERID&quot; = :THEATERID" InsertCommand="INSERT INTO &quot;THEATER&quot; (&quot;THEATERID&quot;, &quot;THEATERNAME&quot;, &quot;THEATERCITY&quot;) VALUES (:THEATERID, :THEATERNAME, :THEATERCITY)" ProviderName="<%$ ConnectionStrings:ConnectionString.ProviderName %>" SelectCommand="SELECT * FROM &quot;THEATER&quot; ORDER BY &quot;THEATERID&quot;" UpdateCommand="UPDATE &quot;THEATER&quot; SET &quot;THEATERNAME&quot; = :THEATERNAME, &quot;THEATERCITY&quot; = :THEATERCITY WHERE &quot;THEATERID&quot; = :THEATERID">
+        <DeleteParameters>
+            <asp:Parameter Name="THEATERID" Type="Decimal" />
+        </DeleteParameters>
+        <InsertParameters>
+            <asp:Parameter Name="THEATERID" Type="Decimal" />
+            <asp:Parameter Name="THEATERNAME" Type="String" />
+            <asp:Parameter Name="THEATERCITY" Type="String" />
+        </InsertParameters>
+        <UpdateParameters>
+            <asp:Parameter Name="THEATERNAME" Type="String" />
+            <asp:Parameter Name="THEATERCITY" Type="String" />
+            <asp:Parameter Name="THEATERID" Type="Decimal" />
+        </UpdateParameters>
+    </asp:SqlDataSource>
 
-<asp:SqlDataSource ID="SqlDataSource2" runat="server" ConnectionString="<%$ ConnectionStrings:ConnectionString %>" DeleteCommand="DELETE FROM &quot;HALL&quot; WHERE &quot;HALLID&quot; = :HALLID" InsertCommand="INSERT INTO &quot;HALL&quot; (&quot;HALLID&quot;, &quot;HALLNAME&quot;, &quot;HALLCAPACITY&quot;) VALUES (:HALLID, :HALLNAME, :HALLCAPACITY)" ProviderName="<%$ ConnectionStrings:ConnectionString.ProviderName %>" SelectCommand="SELECT * FROM &quot;HALL&quot; ORDER BY &quot;HALLID&quot;" UpdateCommand="UPDATE &quot;HALL&quot; SET &quot;HALLNAME&quot; = :HALLNAME, &quot;HALLCAPACITY&quot; = :HALLCAPACITY WHERE &quot;HALLID&quot; = :HALLID">
-    <DeleteParameters>
-        <asp:Parameter Name="HALLID" Type="Decimal" />
-    </DeleteParameters>
-    <InsertParameters>
-        <asp:Parameter Name="HALLID" Type="Decimal" />
-        <asp:Parameter Name="HALLNAME" Type="String" />
-        <asp:Parameter Name="HALLCAPACITY" Type="Decimal" />
-    </InsertParameters>
-    <UpdateParameters>
-        <asp:Parameter Name="HALLNAME" Type="String" />
-        <asp:Parameter Name="HALLCAPACITY" Type="Decimal" />
-        <asp:Parameter Name="HALLID" Type="Decimal" />
-    </UpdateParameters>
-</asp:SqlDataSource>
+    <asp:SqlDataSource ID="SqlDataSource2" runat="server" ConnectionString="<%$ ConnectionStrings:ConnectionString %>" DeleteCommand="DELETE FROM &quot;HALL&quot; WHERE &quot;HALLID&quot; = :HALLID" InsertCommand="INSERT INTO &quot;HALL&quot; (&quot;HALLID&quot;, &quot;HALLNAME&quot;, &quot;HALLCAPACITY&quot;) VALUES (:HALLID, :HALLNAME, :HALLCAPACITY)" ProviderName="<%$ ConnectionStrings:ConnectionString.ProviderName %>" SelectCommand="SELECT * FROM &quot;HALL&quot; ORDER BY &quot;HALLID&quot;" UpdateCommand="UPDATE &quot;HALL&quot; SET &quot;HALLNAME&quot; = :HALLNAME, &quot;HALLCAPACITY&quot; = :HALLCAPACITY WHERE &quot;HALLID&quot; = :HALLID">
+        <DeleteParameters>
+            <asp:Parameter Name="HALLID" Type="Decimal" />
+        </DeleteParameters>
+        <InsertParameters>
+            <asp:Parameter Name="HALLID" Type="Decimal" />
+            <asp:Parameter Name="HALLNAME" Type="String" />
+            <asp:Parameter Name="HALLCAPACITY" Type="Decimal" />
+        </InsertParameters>
+        <UpdateParameters>
+            <asp:Parameter Name="HALLNAME" Type="String" />
+            <asp:Parameter Name="HALLCAPACITY" Type="Decimal" />
+            <asp:Parameter Name="HALLID" Type="Decimal" />
+        </UpdateParameters>
+    </asp:SqlDataSource>
 
-<!-- Add New Details Forms -->
-<hr style="border-top: 2px solid #A48374;" />
-<div class="row">
+    <!-- Add New Details Forms -->
+    <hr style="border-top: 2px solid #A48374;" />
+    <div class="row">
     <div class="col-md-6">
         <h2 class="page-title">Add New Theater</h2>
         <p class="page-subtitle">You can insert new theater details from this form.</p>
@@ -298,6 +297,5 @@
             </asp:FormView>
         </div>
     </div>
-</div>
-
+    </div>
 </asp:Content>

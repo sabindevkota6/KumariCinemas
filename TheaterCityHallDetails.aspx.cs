@@ -27,7 +27,7 @@ namespace Sabin_DAWD
                 {
                     lblErrorMessageTheater.Text = "<strong>Error:</strong> An unexpected error occurred while adding the theater. Please try again.";
                 }
-                
+
                 pnlErrorTheater.Visible = true;
                 e.ExceptionHandled = true;
                 e.KeepInInsertMode = true;
@@ -63,7 +63,7 @@ namespace Sabin_DAWD
             }
         }
 
-        // Theater Delete Logic
+        // Error handling for theater record that has an existing relational dependency
         protected void GridView1_RowDeleted(object sender, GridViewDeletedEventArgs e)
         {
             if (e.Exception != null)
@@ -86,6 +86,7 @@ namespace Sabin_DAWD
             }
         }
 
+        // Confirmation prompt for deleting a theater record
         protected void GridView1_RowDataBound(object sender, GridViewRowEventArgs e)
         {
             if (e.Row.RowType == DataControlRowType.DataRow)
@@ -104,7 +105,7 @@ namespace Sabin_DAWD
             }
         }
 
-        // Hall Delete Logic
+        // Error handling for hall record that has an existing relational dependency
         protected void GridView2_RowDeleted(object sender, GridViewDeletedEventArgs e)
         {
             if (e.Exception != null)
@@ -127,6 +128,7 @@ namespace Sabin_DAWD
             }
         }
 
+        // Confirmation popup for deleting action in hall form
         protected void GridView2_RowDataBound(object sender, GridViewRowEventArgs e)
         {
             if (e.Row.RowType == DataControlRowType.DataRow)

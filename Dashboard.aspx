@@ -123,13 +123,13 @@
 </asp:Content>
 
 <asp:Content ID="BodyContent" ContentPlaceHolderID="MainContent" runat="server">
-<!-- Main Content -->
-<h2 class="page-title">Kumari Cinemas Dashboard</h2>
-<p class="page-subtitle">You can view a quick summary of the cinema system from this dashboard.</p>
-<hr style="border-top: 2px solid #A48374;" />
-
-<!-- Dashboard Image -->
-<img src="https://www.thefilmnepal.com/uploads/medias/kumari-nepali-movie.webp" alt="Kumari Cinemas Dashboard" class="dashboard-image" />
+    <!-- Main Content -->
+    <h2 class="page-title">Kumari Cinemas Dashboard</h2>
+    <p class="page-subtitle">You can view a quick summary of the cinema system from this dashboard.</p>
+    <hr style="border-top: 2px solid #A48374;" />
+    
+    <!-- Dashboard Image -->
+    <img src="https://www.thefilmnepal.com/uploads/medias/kumari-nepali-movie.webp" alt="Kumari Cinemas Dashboard" class="dashboard-image" />
 
 <!-- Dashboard Cards -->
 <div class="cards-wrapper">
